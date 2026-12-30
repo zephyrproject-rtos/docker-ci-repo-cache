@@ -1,4 +1,4 @@
-FROM ghcr.io/zephyrproject-rtos/ci:v0.29.4
+FROM ghcr.io/zephyrproject-rtos/ci:v0.30.1
 
 # Cache Zephyr repositories
 RUN mkdir -p /repo-cache/zephyrproject && \
